@@ -1,0 +1,21 @@
+# Environment variables (Sensitive)
+.env
+backend/.env
+
+# Python virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node.js dependencies & builds
+node_modules/
+dist/
+.eslintcache
+
+# macOS system files
+.DS_Store
+
+# DB data directory (from docker volumes if any are local, though we use named volumes)
+pgdata/
